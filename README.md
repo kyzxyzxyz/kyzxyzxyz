@@ -82,5 +82,7 @@
 | [AI 도서 추천](https://github.com/kyzxyzxyz/ssafy-07-ai-book-recommender) | Django + FastAPI 프록시로 API 키를 숨기고, Guardrail과 구조화 출력으로 요청을 검사·라우팅 | SSAFY · 2인 |
 | [댓글 크롤링·LLM 증강](https://github.com/kyzxyzxyz/ssafy-05-comment-crawling-llm) | Selenium으로 증권 커뮤니티 댓글을 수집하고 LLM으로 필터링·증강·요약, 진행 상황 스트리밍 | SSAFY · 2인 |
 | [도서 AI 파이프라인](https://github.com/kyzxyzxyz/ssafy-02-book-ai-pipeline) | 알라딘 API로 도서 데이터를 수집하고 LLM으로 분류·요약, gTTS로 음성 생성 | SSAFY · 2인 |
-| 도서 커뮤니티 DB 설계·REST API | Django 관계형 모델(팔로우·좋아요 M:N), DRF REST API, 비동기 요청 ([DB 설계](https://github.com/kyzxyzxyz/ssafy-06-thread-db-design) · [REST API](https://github.com/kyzxyzxyz/ssafy-08-thread-rest-api) · [비동기](https://github.com/kyzxyzxyz/ssafy-10-thread-async)) | SSAFY · 2인 |
+| [Django 관계형 DB 설계](https://github.com/kyzxyzxyz/ssafy-06-thread-db-design) | 도서 커뮤니티의 User·Book·Thread·Comment 모델 설계, 팔로우·좋아요 M:N 관계 | SSAFY · 2인 |
+| [Django REST API](https://github.com/kyzxyzxyz/ssafy-08-thread-rest-api) | DRF로 도서·게시글·댓글 REST API 설계, 중첩 Serializer, 상태 코드 설계 | SSAFY · 2인 |
+| [Django 비동기 요청](https://github.com/kyzxyzxyz/ssafy-10-thread-async) | Axios로 새로고침 없이 팔로우·좋아요·댓글·필터링 처리 | SSAFY · 2인 |
 | [Vue 데이터 시각화 SPA](https://github.com/kyzxyzxyz/ssafy-11-vue-dataviz-spa) | 도서 10,000권을 차트로 탐색하고 AI가 시각화 결과를 해석 | SSAFY · 팀 |
