@@ -3,12 +3,13 @@
 - **교육** — 삼성 청년 SW·AI 아카데미(SSAFY) 16기 · 포스코 청년 AI·Big Data 아카데미 28기
 - **자격증** — 정보처리기사 · 빅데이터분석기사 · SQLD · ADsP
 
-| 분야 | 프로젝트 |
-|---|---|
-| **AI 서비스** | FIXAR (RegTech AI) · Crate Digger (RAG) · Stargazing Planner (Agent) · AI 도서 추천 · 댓글 LLM 증강 · 도서 AI 파이프라인 |
-| **백엔드** | FastAPI 운영 서버 (FIXAR) · Django 인증 · 관계형 DB 설계 · REST API · 비동기 요청 |
-| **프론트엔드** | CS 실험 캠퍼스 (React, 진행 중) · Vue 데이터 시각화 SPA · 반응형 웹 · DOM 조작 |
-| **차량용 앱** | FOGO (Android Automotive · Pleos SDK, 현대자동차그룹 공모전) |
+<table>
+  <tr><th nowrap>분야</th><th>프로젝트</th></tr>
+  <tr><td nowrap><b>AI 서비스</b></td><td>FIXAR (RegTech AI) · Crate Digger (RAG) · Stargazing Planner (Agent)<br>AI 도서 추천 · 댓글 LLM 증강 · 도서 AI 파이프라인</td></tr>
+  <tr><td nowrap><b>백엔드</b></td><td>FastAPI 운영 서버 (FIXAR) · Django 인증 · 관계형 DB 설계 · REST API · 비동기 요청</td></tr>
+  <tr><td nowrap><b>프론트엔드</b></td><td>CS 실험 캠퍼스 (React, 진행 중) · Vue 데이터 시각화 SPA · 반응형 웹 · DOM 조작</td></tr>
+  <tr><td nowrap><b>차량용 앱</b></td><td>FOGO (Android Automotive · Pleos SDK, 현대자동차그룹 공모전)</td></tr>
+</table>
 
 ## Tech Stack
 
