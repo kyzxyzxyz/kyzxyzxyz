@@ -47,28 +47,31 @@
 
 <table>
   <tr>
-    <td colspan="2">
+    <td width="50%" valign="top">
       <a href="https://github.com/kyzxyzxyz/foreign-exchange-ai-for-regtech"><img src="assets/fixar.jpg" alt="FIXAR 화면"></a>
-      <br><a href="https://github.com/kyzxyzxyz/foreign-exchange-ai-for-regtech"><b>FIXAR</b></a> · 2026 금융 AI Challenge · 1인 개발
-      <br>은행 외화송금 신청서를 OCR로 읽고, 사유코드·법령을 검색(RAG)해 필요서류와 지급절차를 판정하는 RegTech AI.
-      AI 호출이 실패하면 API → 로컬 모델 → 예시 응답 순서로 자동 대체하고, AWS에 직접 배포해 운영했습니다. 테스트 329건.
-      <br><br><code>FastAPI</code> <code>PostgreSQL</code> <code>ChromaDB</code> <code>Claude OCR</code> <code>Ollama</code> <code>AWS EC2·RDS</code>
+      <br><a href="https://github.com/kyzxyzxyz/foreign-exchange-ai-for-regtech"><b>FIXAR</b></a> · 2026 금융 AI Challenge · 1인
+      <br>은행 외화송금 신청서를 OCR로 읽고, 사유코드·법령을 검색(RAG)해 필요서류와 지급절차를 판정하는 RegTech AI. AI 호출이 실패하면 API → 로컬 모델 → 예시 응답 순서로 자동 대체하고, AWS에 직접 배포해 운영했습니다. 테스트 329건.
+      <br><br><code>FastAPI</code> <code>PostgreSQL</code> <code>ChromaDB</code> <code>Claude OCR</code> <code>AWS EC2·RDS</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/WonhyeongChae/PleosFOGO"><img src="assets/fogo.jpg" alt="FOGO 인트로 화면"></a>
+      <br><a href="https://github.com/WonhyeongChae/PleosFOGO"><b>FOGO</b></a> · 현대자동차그룹 차량용 앱 공모전 · 5인
+      <br>Pleos Connect(Android Automotive)에서 방문한 장소를 기록하고, 첫 도착에 받은 수집품을 지도판에 붙이는 차량용 앱. Pleos AVD 실기 검증을 맡아 위치 권한 안내, 깨진 저장 데이터 복구, 오프닝 화면 등 테스트 결과를 반영했습니다.
+      <br><br><code>Kotlin</code> <code>Android Automotive</code> <code>Pleos SDK</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/kyzxyzxyz/ssafy-ai-03-stargazing-planner"><img src="assets/stargazing.jpg" alt="Stargazing Planner 화면"></a>
-      <br><a href="https://github.com/kyzxyzxyz/ssafy-ai-03-stargazing-planner"><b>Stargazing Planner</b></a> · Agent · 1인
-      <br>"내일 밤 2시간 안에 갈 수 있는 곳" 같은 요청에 관측지와 시간대를 추천하는 Agent.
-      LLM은 분석·문장만, 천문·날씨 계산과 재계획은 코드가 맡습니다.
-      <br><br><code>LangGraph</code> <code>FastAPI</code> <code>SQLite</code> <code>공공 API 4종</code>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://github.com/kyzxyzxyz/ssafy-ai-02-crate-digger"><img src="assets/crate-digger.jpg" alt="Crate Digger 화면"></a>
       <br><a href="https://github.com/kyzxyzxyz/ssafy-ai-02-crate-digger"><b>Crate Digger</b></a> · RAG · 1인
-      <br>곡이 샘플링한 원곡과 제작 비하인드를 근거 문서와 함께 답하는 RAG 서비스.
-      문서 3,951건을 9,345청크로 색인하고, 인용한 근거만 원문 링크와 함께 보여 줍니다.
+      <br>곡이 샘플링한 원곡과 제작 비하인드를 근거 문서와 함께 답하는 RAG 서비스. 문서 3,951건을 9,345청크로 색인하고, 인용한 근거만 원문 링크와 함께 보여 줍니다.
       <br><br><code>LangChain</code> <code>LangGraph</code> <code>ChromaDB</code> <code>Streamlit</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/kyzxyzxyz/ssafy-ai-03-stargazing-planner"><img src="assets/stargazing.jpg" alt="Stargazing Planner 화면"></a>
+      <br><a href="https://github.com/kyzxyzxyz/ssafy-ai-03-stargazing-planner"><b>Stargazing Planner</b></a> · Agent · 1인
+      <br>"내일 밤 2시간 안에 갈 수 있는 곳" 같은 요청에 관측지와 시간대를 추천하는 Agent. LLM은 분석·문장만, 천문·날씨 계산과 재계획은 코드가 맡습니다.
+      <br><br><code>LangGraph</code> <code>FastAPI</code> <code>SQLite</code> <code>공공 API 4종</code>
     </td>
   </tr>
 </table>
@@ -76,9 +79,8 @@
 | 프로젝트 | 내용 | 구분 |
 |---|---|---|
 | [AI 기반 인터랙티브 CS 실험 캠퍼스](https://github.com/ho0829-ui/pjt-fin) | 시뮬레이터로 CS를 실험하고 AI 조교(RAG)·지도교수(Agent)가 돕는 학습 플랫폼. 앱 셸·디자인 시스템·시뮬레이터 담당 (진행 중) | SSAFY 최종 · 2인 |
-| [FOGO](https://github.com/WonhyeongChae/PleosFOGO) | Pleos Connect(Android Automotive)에서 방문한 장소를 기록하고 수집품을 지도판에 붙이는 차량용 앱. Pleos AVD 실기 검증, 위치 권한·저장 데이터 복구, 오프닝 화면 담당 | 현대자동차그룹 공모전 · 5인 |
-| AI 도서 추천 | Django + FastAPI 프록시로 API 키를 숨기고, Guardrail과 구조화 출력으로 요청을 검사·라우팅 | SSAFY · 2인 |
-| 댓글 크롤링·LLM 증강 | Selenium으로 증권 커뮤니티 댓글을 수집하고 LLM으로 필터링·증강·요약, 진행 상황 스트리밍 | SSAFY · 2인 |
-| 도서 AI 파이프라인 | 알라딘 API로 도서 데이터를 수집하고 LLM으로 분류·요약, gTTS로 음성 생성 | SSAFY · 2인 |
-| 도서 커뮤니티 DB 설계·REST API | Django 관계형 모델(팔로우·좋아요 M:N), DRF REST API, 비동기 요청 | SSAFY · 2인 |
-| Vue 데이터 시각화 SPA | 도서 10,000권을 차트로 탐색하고 AI가 시각화 결과를 해석 | SSAFY · 팀 |
+| [AI 도서 추천](https://github.com/kyzxyzxyz/ssafy-07-ai-book-recommender) | Django + FastAPI 프록시로 API 키를 숨기고, Guardrail과 구조화 출력으로 요청을 검사·라우팅 | SSAFY · 2인 |
+| [댓글 크롤링·LLM 증강](https://github.com/kyzxyzxyz/ssafy-05-comment-crawling-llm) | Selenium으로 증권 커뮤니티 댓글을 수집하고 LLM으로 필터링·증강·요약, 진행 상황 스트리밍 | SSAFY · 2인 |
+| [도서 AI 파이프라인](https://github.com/kyzxyzxyz/ssafy-02-book-ai-pipeline) | 알라딘 API로 도서 데이터를 수집하고 LLM으로 분류·요약, gTTS로 음성 생성 | SSAFY · 2인 |
+| 도서 커뮤니티 DB 설계·REST API | Django 관계형 모델(팔로우·좋아요 M:N), DRF REST API, 비동기 요청 ([DB 설계](https://github.com/kyzxyzxyz/ssafy-06-thread-db-design) · [REST API](https://github.com/kyzxyzxyz/ssafy-08-thread-rest-api) · [비동기](https://github.com/kyzxyzxyz/ssafy-10-thread-async)) | SSAFY · 2인 |
+| [Vue 데이터 시각화 SPA](https://github.com/kyzxyzxyz/ssafy-11-vue-dataviz-spa) | 도서 10,000권을 차트로 탐색하고 AI가 시각화 결과를 해석 | SSAFY · 팀 |
