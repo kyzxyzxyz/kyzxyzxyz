@@ -8,6 +8,7 @@
 | **AI 서비스** | FIXAR (RegTech AI) · Crate Digger (RAG) · Stargazing Planner (Agent) · AI 도서 추천 · 댓글 LLM 증강 · 도서 AI 파이프라인 |
 | **백엔드** | FastAPI 운영 서버 (FIXAR) · Django 인증 · 관계형 DB 설계 · REST API · 비동기 요청 |
 | **프론트엔드** | CS 실험 캠퍼스 (React, 진행 중) · Vue 데이터 시각화 SPA · 반응형 웹 · DOM 조작 |
+| **차량용 앱** | FOGO (Android Automotive · Pleos SDK, 현대자동차그룹 공모전) |
 
 ## Tech Stack
 
@@ -33,12 +34,14 @@
 <a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Anetlify"><img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white"></a>
 <a href="https://github.com/kyzxyzxyz?tab=repositories"><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"></a>
 
-**Frontend**&nbsp;
+**Frontend · App**&nbsp;
 <a href="https://github.com/ho0829-ui/pjt-fin"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"></a>
 <a href="https://github.com/ho0829-ui/pjt-fin"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"></a>
 <a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Avue"><img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white"></a>
 <a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Ajavascript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"></a>
 <a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Astreamlit"><img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"></a>
+<a href="https://github.com/WonhyeongChae/PleosFOGO"><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"></a>
+<a href="https://github.com/WonhyeongChae/PleosFOGO"><img src="https://img.shields.io/badge/Android_Automotive-3DDC84?style=flat-square&logo=android&logoColor=white"></a>
 
 ## Projects
 
@@ -73,6 +76,7 @@
 | 프로젝트 | 내용 | 구분 |
 |---|---|---|
 | [AI 기반 인터랙티브 CS 실험 캠퍼스](https://github.com/ho0829-ui/pjt-fin) | 시뮬레이터로 CS를 실험하고 AI 조교(RAG)·지도교수(Agent)가 돕는 학습 플랫폼. 앱 셸·디자인 시스템·시뮬레이터 담당 (진행 중) | SSAFY 최종 · 2인 |
+| [FOGO](https://github.com/WonhyeongChae/PleosFOGO) | Pleos Connect(Android Automotive)에서 방문한 장소를 기록하고 수집품을 지도판에 붙이는 차량용 앱. Pleos AVD 실기 검증, 위치 권한·저장 데이터 복구, 오프닝 화면 담당 | 현대자동차그룹 공모전 · 5인 |
 | AI 도서 추천 | Django + FastAPI 프록시로 API 키를 숨기고, Guardrail과 구조화 출력으로 요청을 검사·라우팅 | SSAFY · 2인 |
 | 댓글 크롤링·LLM 증강 | Selenium으로 증권 커뮤니티 댓글을 수집하고 LLM으로 필터링·증강·요약, 진행 상황 스트리밍 | SSAFY · 2인 |
 | 도서 AI 파이프라인 | 알라딘 API로 도서 데이터를 수집하고 LLM으로 분류·요약, gTTS로 음성 생성 | SSAFY · 2인 |
