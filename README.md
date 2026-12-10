@@ -1,6 +1,7 @@
 ## 최기영 · AI·LLM Backend Engineer
 
 - **교육** — 삼성 청년 SW·AI 아카데미(SSAFY) 16기 · 포스코 청년 AI·Big Data 아카데미 28기
+- **자격증** — 정보처리기사 · 빅데이터분석기사 · SQLD · ADsP
 
 | 분야 | 프로젝트 |
 |---|---|
