@@ -7,8 +7,7 @@
   <tr><th nowrap>분야</th><th>프로젝트</th></tr>
   <tr><td nowrap><b>AI 서비스</b></td><td>FIXAR (RegTech AI) · Crate Digger (RAG) · Stargazing Planner (Agent)<br>AI 도서 추천 · 댓글 LLM 증강 · 도서 AI 파이프라인</td></tr>
   <tr><td nowrap><b>백엔드</b></td><td>FastAPI 운영 서버 (FIXAR) · Django 인증 · 관계형 DB 설계 · REST API · 비동기 요청</td></tr>
-  <tr><td nowrap><b>프론트엔드</b></td><td>CS 실험 캠퍼스 (React, 진행 중) · Vue 데이터 시각화 SPA · 반응형 웹 · DOM 조작</td></tr>
-  <tr><td nowrap><b>차량용 앱</b></td><td>FOGO (Android Automotive · Pleos SDK, 현대자동차그룹 공모전)</td></tr>
+  <tr><td nowrap><b>프론트엔드·앱</b></td><td>FOGO (차량용 Android 앱, 현대자동차그룹 공모전) · CS 실험 캠퍼스 (React, 진행 중)<br>Vue 데이터 시각화 SPA · 반응형 웹 · DOM 조작</td></tr>
 </table>
 
 ## Tech Stack
