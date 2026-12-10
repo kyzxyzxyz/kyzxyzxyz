@@ -5,7 +5,7 @@
 
 | 분야 | 프로젝트 |
 |---|---|
-| **AI 서비스** | FIXAR (RegTech AI) · Crate Digger (RAG) · Stargazing Planner (Agent) · AI 도서 추천 · 댓글 LLM 증강 |
+| **AI 서비스** | FIXAR (RegTech AI) · Crate Digger (RAG) · Stargazing Planner (Agent) · AI 도서 추천 · 댓글 LLM 증강 · 도서 AI 파이프라인 |
 | **백엔드** | FastAPI 운영 서버 (FIXAR) · Django 인증 · 관계형 DB 설계 · REST API · 비동기 요청 |
 | **프론트엔드** | CS 실험 캠퍼스 (React, 진행 중) · Vue 데이터 시각화 SPA · 반응형 웹 · DOM 조작 |
 
@@ -75,5 +75,6 @@
 | [AI 기반 인터랙티브 CS 실험 캠퍼스](https://github.com/ho0829-ui/pjt-fin) | 시뮬레이터로 CS를 실험하고 AI 조교(RAG)·지도교수(Agent)가 돕는 학습 플랫폼. 앱 셸·디자인 시스템·시뮬레이터 담당 (진행 중) | SSAFY 최종 · 2인 |
 | AI 도서 추천 | Django + FastAPI 프록시로 API 키를 숨기고, Guardrail과 구조화 출력으로 요청을 검사·라우팅 | SSAFY · 2인 |
 | 댓글 크롤링·LLM 증강 | Selenium으로 증권 커뮤니티 댓글을 수집하고 LLM으로 필터링·증강·요약, 진행 상황 스트리밍 | SSAFY · 2인 |
+| 도서 AI 파이프라인 | 알라딘 API로 도서 데이터를 수집하고 LLM으로 분류·요약, gTTS로 음성 생성 | SSAFY · 2인 |
 | 도서 커뮤니티 DB 설계·REST API | Django 관계형 모델(팔로우·좋아요 M:N), DRF REST API, 비동기 요청 | SSAFY · 2인 |
 | Vue 데이터 시각화 SPA | 도서 10,000권을 차트로 탐색하고 AI가 시각화 결과를 해석 | SSAFY · 팀 |
