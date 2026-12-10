@@ -1,9 +1,14 @@
-### AI·LLM · 백엔드 엔지니어 지망 · SSAFY 16기
+## 최기영 · AI·LLM Backend Engineer
 
-근거를 찾아 답하는 AI와, 외부 API가 실패해도 멈추지 않는 서버를 만듭니다.
+은행 외화송금 서류를 읽고 필요서류를 판정하는 AI를 혼자 만들어 AWS에 배포·운영했습니다.<br>
+LLM이 틀릴 수 있다는 전제로, 답에는 근거를 붙이고 외부 API가 실패해도 서비스가 멈추지 않게 설계합니다.
 
-- **지금 집중** — RAG · AI Agent(LangGraph) · FastAPI · AWS 배포
-- **최근** — 2026 금융 AI Challenge 출품작 FIXAR 1인 개발·운영 배포
+| 분야 | 프로젝트 |
+|---|---|
+| **AI 서비스** | FIXAR (RegTech AI) · Crate Digger (RAG) · Stargazing Planner (Agent) · AI 도서 추천 · 댓글 LLM 증강 |
+| **백엔드** | FastAPI 운영 서버 (FIXAR) · Django 인증 · 관계형 DB 설계 · REST API · 비동기 요청 |
+| **프론트엔드** | CS 실험 캠퍼스 (React, 진행 중) · Vue 데이터 시각화 SPA · 반응형 웹 · DOM 조작 |
+| **알고리즘** | SWEA 문제 풀이 66개 |
 
 ## Tech Stack
 
