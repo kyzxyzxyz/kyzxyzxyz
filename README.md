@@ -1,0 +1,75 @@
+### AI·LLM · 백엔드 엔지니어 지망 · SSAFY 16기
+
+근거를 찾아 답하는 AI와, 외부 API가 실패해도 멈추지 않는 서버를 만듭니다.
+
+- **지금 집중** — RAG · AI Agent(LangGraph) · FastAPI · AWS 배포
+- **최근** — 2026 금융 AI Challenge 출품작 FIXAR 1인 개발·운영 배포
+
+## Tech Stack
+
+**AI**&nbsp;
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white">
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white">
+<img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square">
+<img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white">
+<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white">
+<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white">
+
+**Backend**&nbsp;
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
+<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white">
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white">
+<img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white">
+
+**Infra**&nbsp;
+<img src="https://img.shields.io/badge/AWS_EC2·RDS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white">
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
+<img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white">
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
+
+**Frontend**&nbsp;
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+<img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
+
+## Projects
+
+<table>
+  <tr>
+    <td colspan="2">
+      <a href="https://github.com/kyzxyzxyz/foreign-exchange-ai-for-regtech"><img src="assets/fixar.jpg" alt="FIXAR 화면"></a>
+      <br><a href="https://github.com/kyzxyzxyz/foreign-exchange-ai-for-regtech"><b>FIXAR</b></a> · 2026 금융 AI Challenge · 1인 개발
+      <br>은행 외화송금 신청서를 OCR로 읽고, 사유코드·법령을 검색(RAG)해 필요서류와 지급절차를 판정하는 RegTech AI.
+      AI 호출이 실패하면 API → 로컬 모델 → 예시 응답 순서로 자동 대체하고, AWS에 직접 배포해 운영했습니다. 테스트 329건.
+      <br><br><code>FastAPI</code> <code>PostgreSQL</code> <code>ChromaDB</code> <code>Claude OCR</code> <code>Ollama</code> <code>AWS EC2·RDS</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/kyzxyzxyz/ssafy-ai-03-stargazing-planner"><img src="assets/stargazing.jpg" alt="Stargazing Planner 화면"></a>
+      <br><a href="https://github.com/kyzxyzxyz/ssafy-ai-03-stargazing-planner"><b>Stargazing Planner</b></a> · Agent · 1인
+      <br>"내일 밤 2시간 안에 갈 수 있는 곳" 같은 요청에 관측지와 시간대를 추천하는 Agent.
+      LLM은 분석·문장만, 천문·날씨 계산과 재계획은 코드가 맡습니다.
+      <br><br><code>LangGraph</code> <code>FastAPI</code> <code>SQLite</code> <code>공공 API 4종</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/kyzxyzxyz/ssafy-ai-02-crate-digger"><img src="assets/crate-digger.jpg" alt="Crate Digger 화면"></a>
+      <br><a href="https://github.com/kyzxyzxyz/ssafy-ai-02-crate-digger"><b>Crate Digger</b></a> · RAG · 1인
+      <br>곡이 샘플링한 원곡과 제작 비하인드를 근거 문서와 함께 답하는 RAG 서비스.
+      문서 3,951건을 9,345청크로 색인하고, 인용한 근거만 원문 링크와 함께 보여 줍니다.
+      <br><br><code>LangChain</code> <code>LangGraph</code> <code>ChromaDB</code> <code>Streamlit</code>
+    </td>
+  </tr>
+</table>
+
+| 프로젝트 | 내용 | 구분 |
+|---|---|---|
+| [AI 기반 인터랙티브 CS 실험 캠퍼스](https://github.com/ho0829-ui/pjt-fin) | 시뮬레이터로 CS를 실험하고 AI 조교(RAG)·지도교수(Agent)가 돕는 학습 플랫폼. 앱 셸·디자인 시스템·시뮬레이터 담당 (진행 중) | SSAFY 최종 · 2인 |
+| AI 도서 추천 | Django + FastAPI 프록시로 API 키를 숨기고, Guardrail과 구조화 출력으로 요청을 검사·라우팅 | SSAFY · 2인 |
+| 댓글 크롤링·LLM 증강 | Selenium으로 증권 커뮤니티 댓글을 수집하고 LLM으로 필터링·증강·요약, 진행 상황 스트리밍 | SSAFY · 2인 |
+| 도서 커뮤니티 DB 설계·REST API | Django 관계형 모델(팔로우·좋아요 M:N), DRF REST API, 비동기 요청 | SSAFY · 2인 |
+| Vue 데이터 시각화 SPA | 도서 10,000권을 차트로 탐색하고 AI가 시각화 결과를 해석 | SSAFY · 팀 |
