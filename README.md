@@ -12,33 +12,33 @@
 ## Tech Stack
 
 **AI**&nbsp;
-<a href="https://www.langchain.com/"><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"></a>
-<a href="https://www.langchain.com/langgraph"><img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white"></a>
-<a href="https://www.trychroma.com/"><img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square"></a>
-<a href="https://platform.openai.com/"><img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white"></a>
-<a href="https://www.anthropic.com/claude"><img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white"></a>
-<a href="https://ollama.com/"><img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"></a>
+<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Alangchain"><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"></a>
+<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Alanggraph"><img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white"></a>
+<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Achromadb"><img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square"></a>
+<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Aopenai"><img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white"></a>
+<a href="https://github.com/kyzxyzxyz/foreign-exchange-ai-for-regtech"><img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white"></a>
+<a href="https://github.com/kyzxyzxyz/foreign-exchange-ai-for-regtech"><img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"></a>
 
 **Backend**&nbsp;
-<a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"></a>
-<a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"></a>
-<a href="https://www.djangoproject.com/"><img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"></a>
-<a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"></a>
-<a href="https://www.sqlite.org/"><img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"></a>
-<a href="https://docs.pytest.org/"><img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"></a>
+<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Apython"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"></a>
+<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Afastapi"><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"></a>
+<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Adjango"><img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"></a>
+<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Apostgresql"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"></a>
+<a href="https://github.com/kyzxyzxyz/ssafy-ai-03-stargazing-planner"><img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"></a>
+<a href="https://github.com/kyzxyzxyz/foreign-exchange-ai-for-regtech"><img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"></a>
 
 **Infra**&nbsp;
-<a href="https://aws.amazon.com/"><img src="https://img.shields.io/badge/AWS_EC2·RDS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"></a>
-<a href="https://www.kernel.org/"><img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"></a>
-<a href="https://www.netlify.com/"><img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white"></a>
-<a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"></a>
+<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Aaws"><img src="https://img.shields.io/badge/AWS_EC2·RDS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"></a>
+<a href="https://github.com/kyzxyzxyz/foreign-exchange-ai-for-regtech"><img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"></a>
+<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Anetlify"><img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white"></a>
+<a href="https://github.com/kyzxyzxyz?tab=repositories"><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"></a>
 
 **Frontend**&nbsp;
-<a href="https://react.dev/"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"></a>
-<a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"></a>
-<a href="https://vuejs.org/"><img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white"></a>
-<a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"></a>
-<a href="https://streamlit.io/"><img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"></a>
+<a href="https://github.com/ho0829-ui/pjt-fin"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"></a>
+<a href="https://github.com/ho0829-ui/pjt-fin"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"></a>
+<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Avue"><img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white"></a>
+<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Ajavascript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"></a>
+<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Astreamlit"><img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"></a>
 
 ## Projects
 
