@@ -49,7 +49,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/kyzxyzxyz/foreign-exchange-ai-for-regtech"><img src="assets/fixar.jpg" alt="FIXAR 화면"></a>
-      <br><a href="https://github.com/kyzxyzxyz/foreign-exchange-ai-for-regtech"><b>FIXAR</b></a> · 2026 금융 AI Challenge · 1인
+      <br><a href="https://github.com/kyzxyzxyz/foreign-exchange-ai-for-regtech"><b>FIXAR</b></a> · 2026 금융 AI Challenge · 4인
       <br>은행 외화송금 신청서를 OCR로 읽고, 사유코드·법령을 검색(RAG)해 필요서류와 지급절차를 판정하는 RegTech AI. AI 호출이 실패하면 API → 로컬 모델 → 예시 응답 순서로 자동 대체하고, AWS에 직접 배포해 운영했습니다. 테스트 329건.
       <br><br><code>FastAPI</code> <code>PostgreSQL</code> <code>ChromaDB</code> <code>Claude OCR</code> <code>AWS EC2·RDS</code>
     </td>
