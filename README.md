@@ -8,7 +8,6 @@
 | **AI 서비스** | FIXAR (RegTech AI) · Crate Digger (RAG) · Stargazing Planner (Agent) · AI 도서 추천 · 댓글 LLM 증강 |
 | **백엔드** | FastAPI 운영 서버 (FIXAR) · Django 인증 · 관계형 DB 설계 · REST API · 비동기 요청 |
 | **프론트엔드** | CS 실험 캠퍼스 (React, 진행 중) · Vue 데이터 시각화 SPA · 반응형 웹 · DOM 조작 |
-| **알고리즘** | SWEA 문제 풀이 66개 |
 
 ## Tech Stack
 
