@@ -83,17 +83,13 @@
       <br>CS 개념을 시뮬레이터로 직접 실험하고 AI 조교(RAG)·지도교수가 이해를 돕는 학습 서비스. 명세와 작업 지시서를 쓰고, 캠퍼스 지도·연구동 3D 모델, 학회장·연구원 프로필·내 연구실, 시뮬레이터 2종을 맡았습니다. <a href="https://comwonjeong.duckdns.org">배포 중</a>.
       <br><br><code>Django</code> <code>Vue 3</code> <code>TypeScript</code> <code>Three.js</code> <code>PostgreSQL·pgvector</code>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/kyzxyzxyz/ssafy-07-ai-book-recommender"><img src="assets/ai-book-recommender.jpg" alt="AI 도서 추천 표지 생성 화면"></a>
-      <br><a href="https://github.com/kyzxyzxyz/ssafy-07-ai-book-recommender"><b>AI 도서 추천</b></a> · SSAFY · 2인
-      <br>Django 화면과 FastAPI 프록시를 나눠 API 키를 숨기고, Guardrail과 구조화 출력으로 요청을 검사해 텍스트·이미지 모델로 라우팅하는 도서 추천 서비스. 표지 생성·표지 분석·음성 변환까지 제공합니다.
-      <br><br><code>Django</code> <code>FastAPI</code> <code>OpenAI API</code> <code>Guardrail</code>
-    </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
 | 프로젝트 | 내용 | 구분 |
 |---|---|---|
+| [AI 도서 추천](https://github.com/kyzxyzxyz/ssafy-07-ai-book-recommender) | Django + FastAPI 프록시로 API 키를 숨기고, Guardrail과 구조화 출력으로 요청을 검사·라우팅 | SSAFY · 2인 |
 | [댓글 크롤링·LLM 증강](https://github.com/kyzxyzxyz/ssafy-05-comment-crawling-llm) | Selenium으로 증권 커뮤니티 댓글을 수집하고 LLM으로 필터링·증강·요약, 진행 상황 스트리밍 | SSAFY · 2인 |
 | [도서 AI 파이프라인](https://github.com/kyzxyzxyz/ssafy-02-book-ai-pipeline) | 알라딘 API로 도서 데이터를 수집하고 LLM으로 분류·요약, gTTS로 음성 생성 | SSAFY · 2인 |
 | [Django 관계형 DB 설계](https://github.com/kyzxyzxyz/ssafy-06-thread-db-design) | 도서 커뮤니티의 User·Book·Thread·Comment 모델 설계, 팔로우·좋아요 M:N 관계 | SSAFY · 2인 |
