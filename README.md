@@ -76,15 +76,27 @@
       <br><br><code>LangGraph</code> <code>FastAPI</code> <code>SQLite</code> <code>공공 API 4종</code>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/kyzxyzxyz/ssafy-13-comwonjeong"><img src="assets/comwonjeong.jpg" alt="컴원정 캠퍼스 지도 화면"></a>
+      <br><a href="https://github.com/kyzxyzxyz/ssafy-13-comwonjeong"><b>컴원정</b></a> · SSAFY 최종 프로젝트 · 2인
+      <br>CS 개념을 시뮬레이터로 직접 실험하고 AI 조교(RAG)·지도교수가 이해를 돕는 학습 서비스. 명세와 작업 지시서를 쓰고, 캠퍼스 지도·연구동 3D 모델, 학회장·연구원 프로필·내 연구실, 시뮬레이터 2종을 맡았습니다. <a href="https://comwonjeong.duckdns.org">배포 중</a>.
+      <br><br><code>Django</code> <code>Vue 3</code> <code>TypeScript</code> <code>Three.js</code> <code>PostgreSQL·pgvector</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/kyzxyzxyz/ssafy-11-vue-dataviz-spa"><img src="assets/chaekgyeol.jpg" alt="책결 인사이트 대시보드 화면"></a>
+      <br><a href="https://github.com/kyzxyzxyz/ssafy-11-vue-dataviz-spa"><b>책결</b></a> · Vue 데이터 시각화 SPA · 2인
+      <br>도서 10,000권의 평점·판매·리뷰를 차트 8종으로 탐색하고 독서 노트를 쓰는 SPA. 110가지 장르 표기를 7개로 정리하는 전처리, 필터와 함께 갱신되는 대시보드, 집계 요약만 보내는 AI 해석을 구현했습니다.
+      <br><br><code>Vue 3</code> <code>Chart.js</code> <code>ECharts</code> <code>OpenAI API</code>
+    </td>
+  </tr>
 </table>
 
 | 프로젝트 | 내용 | 구분 |
 |---|---|---|
-| [컴원정 — AI 기반 인터랙티브 CS 실험 캠퍼스](https://github.com/kyzxyzxyz/ssafy-13-comwonjeong) | 시뮬레이터로 CS를 실험하고 AI 조교(RAG)·지도교수가 돕는 학습 서비스 ([배포](https://comwonjeong.duckdns.org)). 명세·작업 지시서, 캠퍼스 지도·3D 연구동, 학회장·연구원 프로필·내 연구실, 시뮬레이터 2종 담당 | SSAFY 최종 · 2인 |
 | [AI 도서 추천](https://github.com/kyzxyzxyz/ssafy-07-ai-book-recommender) | Django + FastAPI 프록시로 API 키를 숨기고, Guardrail과 구조화 출력으로 요청을 검사·라우팅 | SSAFY · 2인 |
 | [댓글 크롤링·LLM 증강](https://github.com/kyzxyzxyz/ssafy-05-comment-crawling-llm) | Selenium으로 증권 커뮤니티 댓글을 수집하고 LLM으로 필터링·증강·요약, 진행 상황 스트리밍 | SSAFY · 2인 |
 | [도서 AI 파이프라인](https://github.com/kyzxyzxyz/ssafy-02-book-ai-pipeline) | 알라딘 API로 도서 데이터를 수집하고 LLM으로 분류·요약, gTTS로 음성 생성 | SSAFY · 2인 |
 | [Django 관계형 DB 설계](https://github.com/kyzxyzxyz/ssafy-06-thread-db-design) | 도서 커뮤니티의 User·Book·Thread·Comment 모델 설계, 팔로우·좋아요 M:N 관계 | SSAFY · 2인 |
 | [Django REST API](https://github.com/kyzxyzxyz/ssafy-08-thread-rest-api) | DRF로 도서·게시글·댓글 REST API 설계, 중첩 Serializer, 상태 코드 설계 | SSAFY · 2인 |
 | [Django 비동기 요청](https://github.com/kyzxyzxyz/ssafy-10-thread-async) | Axios로 새로고침 없이 팔로우·좋아요·댓글·필터링 처리 | SSAFY · 2인 |
-| [Vue 데이터 시각화 SPA](https://github.com/kyzxyzxyz/ssafy-11-vue-dataviz-spa) | 도서 10,000권을 차트로 탐색하고 AI가 시각화 결과를 해석 | SSAFY · 2인 |
