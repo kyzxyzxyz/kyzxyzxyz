@@ -12,38 +12,39 @@
 
 ## Tech Stack
 
-**AI**&nbsp;
-<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Alangchain"><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"></a>
-<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Alanggraph"><img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white"></a>
-<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Achromadb"><img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square"></a>
-<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Aopenai"><img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white"></a>
-<a href="https://github.com/kyzxyzxyz/foreign-exchange-ai-for-regtech"><img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white"></a>
-<a href="https://github.com/kyzxyzxyz/foreign-exchange-ai-for-regtech"><img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"></a>
-
-**Backend**&nbsp;
-<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Apython"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"></a>
-<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Afastapi"><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"></a>
-<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Adjango"><img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"></a>
-<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Apostgresql"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"></a>
-<a href="https://github.com/kyzxyzxyz/ssafy-ai-03-stargazing-planner"><img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"></a>
-<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Aredis"><img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"></a>
-<a href="https://github.com/kyzxyzxyz/foreign-exchange-ai-for-regtech"><img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"></a>
-
-**Infra**&nbsp;
-<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Aaws"><img src="https://img.shields.io/badge/AWS_EC2·RDS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"></a>
-<a href="https://github.com/kyzxyzxyz/ssafy-13-comwonjeong"><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"></a>
-<a href="https://github.com/kyzxyzxyz/foreign-exchange-ai-for-regtech"><img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"></a>
-<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Anetlify"><img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white"></a>
-<a href="https://github.com/kyzxyzxyz?tab=repositories"><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"></a>
-
-**Frontend · App**&nbsp;
-<a href="https://github.com/kyzxyzxyz/ssafy-13-comwonjeong"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"></a>
-<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Athreejs"><img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"></a>
-<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Avue"><img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white"></a>
-<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Ajavascript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"></a>
-<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Astreamlit"><img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"></a>
-<a href="https://github.com/WonhyeongChae/PleosFOGO"><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"></a>
-<a href="https://github.com/WonhyeongChae/PleosFOGO"><img src="https://img.shields.io/badge/Android_Automotive-3DDC84?style=flat-square&logo=android&logoColor=white"></a>
+<table>
+  <tr><td nowrap><b>Infra</b></td><td>
+    <a href="https://github.com/kyzxyzxyz/foreign-exchange-ai-for-regtech"><img src="https://img.shields.io/badge/AWS_EC2-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"></a>
+    <a href="https://github.com/kyzxyzxyz/ssafy-13-comwonjeong"><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"></a>
+    <a href="https://github.com/kyzxyzxyz/foreign-exchange-ai-for-regtech"><img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"></a>
+    <a href="https://github.com/kyzxyzxyz/foreign-exchange-ai-for-regtech"><img src="https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white"></a>
+    <a href="https://github.com/ho0829-ui/pjt-fin"><img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"></a>
+    <a href="https://github.com/kyzxyzxyz/ssafy-13-comwonjeong"><img src="https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white"></a>
+    <a href="https://github.com/kyzxyzxyz?tab=repositories"><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"></a>
+  </td></tr>
+  <tr><td nowrap><b>Backend</b></td><td>
+    <a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Apython"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"></a>
+    <a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Afastapi"><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"></a>
+    <a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Adjango"><img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"></a>
+    <a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Apostgresql"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"></a>
+    <a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Aredis"><img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"></a>
+    <a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Acelery"><img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white"></a>
+    <a href="https://github.com/kyzxyzxyz/ssafy-ai-03-stargazing-planner"><img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"></a>
+  </td></tr>
+  <tr><td nowrap><b>AI</b></td><td>
+    <a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Alanggraph"><img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white"></a>
+    <a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Achromadb"><img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square"></a>
+    <a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Apgvector"><img src="https://img.shields.io/badge/pgvector-336791?style=flat-square"></a>
+    <a href="https://github.com/kyzxyzxyz?tab=repositories"><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"></a>
+  </td></tr>
+  <tr><td nowrap><b>Frontend · App</b></td><td>
+    <a href="https://github.com/ho0829-ui/pjt-fin"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"></a>
+    <a href="https://github.com/kyzxyzxyz/ssafy-13-comwonjeong"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"></a>
+    <a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Avue"><img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white"></a>
+    <a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Athreejs"><img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"></a>
+    <a href="https://github.com/WonhyeongChae/PleosFOGO"><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"></a>
+  </td></tr>
+</table>
 
 ## Projects
 
