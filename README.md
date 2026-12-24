@@ -84,19 +84,19 @@
       <br><br><code>Django</code> <code>Vue 3</code> <code>TypeScript</code> <code>Three.js</code> <code>PostgreSQL·pgvector</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/kyzxyzxyz/ssafy-11-vue-dataviz-spa"><img src="assets/chaekgyeol.jpg" alt="책결 인사이트 대시보드 화면"></a>
-      <br><a href="https://github.com/kyzxyzxyz/ssafy-11-vue-dataviz-spa"><b>책결</b></a> · Vue 데이터 시각화 SPA · 2인
-      <br>도서 10,000권의 평점·판매·리뷰를 차트 8종으로 탐색하고 독서 노트를 쓰는 SPA. 110가지 장르 표기를 7개로 정리하는 전처리, 필터와 함께 갱신되는 대시보드, 집계 요약만 보내는 AI 해석을 구현했습니다.
-      <br><br><code>Vue 3</code> <code>Chart.js</code> <code>ECharts</code> <code>OpenAI API</code>
+      <a href="https://github.com/kyzxyzxyz/ssafy-07-ai-book-recommender"><img src="assets/ai-book-recommender.jpg" alt="AI 도서 추천 표지 생성 화면"></a>
+      <br><a href="https://github.com/kyzxyzxyz/ssafy-07-ai-book-recommender"><b>AI 도서 추천</b></a> · SSAFY · 2인
+      <br>Django 화면과 FastAPI 프록시를 나눠 API 키를 숨기고, Guardrail과 구조화 출력으로 요청을 검사해 텍스트·이미지 모델로 라우팅하는 도서 추천 서비스. 표지 생성·표지 분석·음성 변환까지 제공합니다.
+      <br><br><code>Django</code> <code>FastAPI</code> <code>OpenAI API</code> <code>Guardrail</code>
     </td>
   </tr>
 </table>
 
 | 프로젝트 | 내용 | 구분 |
 |---|---|---|
-| [AI 도서 추천](https://github.com/kyzxyzxyz/ssafy-07-ai-book-recommender) | Django + FastAPI 프록시로 API 키를 숨기고, Guardrail과 구조화 출력으로 요청을 검사·라우팅 | SSAFY · 2인 |
 | [댓글 크롤링·LLM 증강](https://github.com/kyzxyzxyz/ssafy-05-comment-crawling-llm) | Selenium으로 증권 커뮤니티 댓글을 수집하고 LLM으로 필터링·증강·요약, 진행 상황 스트리밍 | SSAFY · 2인 |
 | [도서 AI 파이프라인](https://github.com/kyzxyzxyz/ssafy-02-book-ai-pipeline) | 알라딘 API로 도서 데이터를 수집하고 LLM으로 분류·요약, gTTS로 음성 생성 | SSAFY · 2인 |
 | [Django 관계형 DB 설계](https://github.com/kyzxyzxyz/ssafy-06-thread-db-design) | 도서 커뮤니티의 User·Book·Thread·Comment 모델 설계, 팔로우·좋아요 M:N 관계 | SSAFY · 2인 |
 | [Django REST API](https://github.com/kyzxyzxyz/ssafy-08-thread-rest-api) | DRF로 도서·게시글·댓글 REST API 설계, 중첩 Serializer, 상태 코드 설계 | SSAFY · 2인 |
 | [Django 비동기 요청](https://github.com/kyzxyzxyz/ssafy-10-thread-async) | Axios로 새로고침 없이 팔로우·좋아요·댓글·필터링 처리 | SSAFY · 2인 |
+| [Vue 데이터 시각화 SPA](https://github.com/kyzxyzxyz/ssafy-11-vue-dataviz-spa) | 도서 10,000권을 차트로 탐색하고 AI가 시각화 결과를 해석 | SSAFY · 2인 |
