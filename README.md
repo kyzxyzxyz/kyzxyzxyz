@@ -7,7 +7,7 @@
   <tr><th nowrap>분야</th><th>프로젝트</th></tr>
   <tr><td nowrap><b>AI 서비스</b></td><td>FIXAR (RegTech AI) · Crate Digger (RAG) · Stargazing Planner (Agent)<br>AI 도서 추천 · 댓글 LLM 증강 · 도서 AI 파이프라인</td></tr>
   <tr><td nowrap><b>백엔드</b></td><td>FastAPI 운영 서버 (FIXAR) · Django 인증 · 관계형 DB 설계 · REST API · 비동기 요청</td></tr>
-  <tr><td nowrap><b>프론트엔드·앱</b></td><td>FOGO (차량용 Android 앱, 현대자동차그룹 공모전) · CS 실험 캠퍼스 (React, 진행 중)<br>Vue 데이터 시각화 SPA · 반응형 웹 · DOM 조작</td></tr>
+  <tr><td nowrap><b>프론트엔드·앱</b></td><td>FOGO (차량용 Android 앱, 현대자동차그룹 공모전) · 컴원정 (Vue 3 · TypeScript · Three.js)<br>Vue 데이터 시각화 SPA · 반응형 웹 · DOM 조작</td></tr>
 </table>
 
 ## Tech Stack
@@ -26,17 +26,19 @@
 <a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Adjango"><img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"></a>
 <a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Apostgresql"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"></a>
 <a href="https://github.com/kyzxyzxyz/ssafy-ai-03-stargazing-planner"><img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"></a>
+<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Aredis"><img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"></a>
 <a href="https://github.com/kyzxyzxyz/foreign-exchange-ai-for-regtech"><img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"></a>
 
 **Infra**&nbsp;
 <a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Aaws"><img src="https://img.shields.io/badge/AWS_EC2·RDS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"></a>
+<a href="https://github.com/kyzxyzxyz/ssafy-13-comwonjeong"><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"></a>
 <a href="https://github.com/kyzxyzxyz/foreign-exchange-ai-for-regtech"><img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"></a>
 <a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Anetlify"><img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white"></a>
 <a href="https://github.com/kyzxyzxyz?tab=repositories"><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"></a>
 
 **Frontend · App**&nbsp;
-<a href="https://github.com/ho0829-ui/pjt-fin"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"></a>
-<a href="https://github.com/ho0829-ui/pjt-fin"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"></a>
+<a href="https://github.com/kyzxyzxyz/ssafy-13-comwonjeong"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"></a>
+<a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Athreejs"><img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"></a>
 <a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Avue"><img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white"></a>
 <a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Ajavascript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"></a>
 <a href="https://github.com/kyzxyzxyz?tab=repositories&q=topic%3Astreamlit"><img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"></a>
@@ -78,11 +80,11 @@
 
 | 프로젝트 | 내용 | 구분 |
 |---|---|---|
-| [AI 기반 인터랙티브 CS 실험 캠퍼스](https://github.com/ho0829-ui/pjt-fin) | 시뮬레이터로 CS를 실험하고 AI 조교(RAG)·지도교수(Agent)가 돕는 학습 플랫폼. 앱 셸·디자인 시스템·시뮬레이터 담당 (진행 중) | SSAFY 최종 · 2인 |
+| [컴원정 — AI 기반 인터랙티브 CS 실험 캠퍼스](https://github.com/kyzxyzxyz/ssafy-13-comwonjeong) | 시뮬레이터로 CS를 실험하고 AI 조교(RAG)·지도교수가 돕는 학습 서비스 ([배포](https://comwonjeong.duckdns.org)). 명세·작업 지시서, 캠퍼스 지도·3D 연구동, 학회장·연구원 프로필·내 연구실, 시뮬레이터 2종 담당 | SSAFY 최종 · 2인 |
 | [AI 도서 추천](https://github.com/kyzxyzxyz/ssafy-07-ai-book-recommender) | Django + FastAPI 프록시로 API 키를 숨기고, Guardrail과 구조화 출력으로 요청을 검사·라우팅 | SSAFY · 2인 |
 | [댓글 크롤링·LLM 증강](https://github.com/kyzxyzxyz/ssafy-05-comment-crawling-llm) | Selenium으로 증권 커뮤니티 댓글을 수집하고 LLM으로 필터링·증강·요약, 진행 상황 스트리밍 | SSAFY · 2인 |
 | [도서 AI 파이프라인](https://github.com/kyzxyzxyz/ssafy-02-book-ai-pipeline) | 알라딘 API로 도서 데이터를 수집하고 LLM으로 분류·요약, gTTS로 음성 생성 | SSAFY · 2인 |
 | [Django 관계형 DB 설계](https://github.com/kyzxyzxyz/ssafy-06-thread-db-design) | 도서 커뮤니티의 User·Book·Thread·Comment 모델 설계, 팔로우·좋아요 M:N 관계 | SSAFY · 2인 |
 | [Django REST API](https://github.com/kyzxyzxyz/ssafy-08-thread-rest-api) | DRF로 도서·게시글·댓글 REST API 설계, 중첩 Serializer, 상태 코드 설계 | SSAFY · 2인 |
 | [Django 비동기 요청](https://github.com/kyzxyzxyz/ssafy-10-thread-async) | Axios로 새로고침 없이 팔로우·좋아요·댓글·필터링 처리 | SSAFY · 2인 |
-| [Vue 데이터 시각화 SPA](https://github.com/kyzxyzxyz/ssafy-11-vue-dataviz-spa) | 도서 10,000권을 차트로 탐색하고 AI가 시각화 결과를 해석 | SSAFY · 팀 |
+| [Vue 데이터 시각화 SPA](https://github.com/kyzxyzxyz/ssafy-11-vue-dataviz-spa) | 도서 10,000권을 차트로 탐색하고 AI가 시각화 결과를 해석 | SSAFY · 2인 |
