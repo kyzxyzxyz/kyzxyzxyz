@@ -88,7 +88,7 @@
     <td width="50%" valign="top">
       <a href="https://github.com/kyzxyzxyz/ssafy-13-comwonjeong"><img src="assets/comwonjeong.jpg" alt="컴원정 캠퍼스 지도 화면"></a>
       <br><a href="https://github.com/kyzxyzxyz/ssafy-13-comwonjeong"><b>컴원정</b></a> · SSAFY 최종 프로젝트 · 2인
-      <br>CS 개념을 시뮬레이터로 직접 실험하고 AI 조교(RAG)·지도교수가 이해를 돕는 학습 서비스. 명세와 작업 지시서를 쓰고, 캠퍼스 지도·연구동 3D 모델, 학회장·연구원 프로필·내 연구실, 시뮬레이터 2종을 맡았습니다. AWS에 배포해 발표까지 운영했습니다(2026.12 종료).
+      <br><b>컴</b>퓨터 <b>원</b>리의 <b>정</b>석. CS 개념을 시뮬레이터로 직접 실험하고 AI 조교(RAG)·지도교수가 이해를 돕는 학습 서비스. 명세와 작업 지시서를 쓰고, 캠퍼스 지도·연구동 3D 모델, 학회장·연구원 프로필·내 연구실, 시뮬레이터 2종을 맡았습니다. AWS에 배포해 발표까지 운영했습니다(2026.12 종료).
       <br><br><code>Django</code> <code>Vue 3</code> <code>TypeScript</code> <code>Three.js</code> <code>PostgreSQL·pgvector</code>
     </td>
     <td width="50%" valign="top"></td>
